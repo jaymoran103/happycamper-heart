@@ -1,16 +1,21 @@
 # HappyCamper
 
-> **Camp staff:** head to the [downloads page](https://jaymoran103.github.io/happycamper-demo/) to get the latest installer. No technical setup needed. Message Jay on WhatsApp if you have questions!
+See the [demo site](https://jaymoran103.github.io/happycamper-demo/) for the newest download and an in-browser demo of core features.
 
-HappyCamper is a Java Swing desktop app for camp roster validation. It cross-references camper and activity rosters to surface scheduling problems: activity conflicts, swim level mismatches, unfulfilled preferences, and more.
 
-This repository serves as a **rapid-prototype distribution point** throughout the early 2026 summer season — features are shipped directly to staff for real-world feedback, with git discipline and architecture taking a back seat to iteration speed. This approach was intentional: the goal is learn fast with active users, not to build clean, optimized software. (yet)
+## About
 
-The results of that work inform **[happycamper-v3](https://github.com/jaymoran103/happycamper-v3)**, where development continues with proper branching, PRs, and documentation.
+HappyCamper is a desktop for camp roster management, built with Java Swing with bundled distributions for Windows, Mac, and Linux. 
+
+It cross-references camper and activity rosters to surface scheduling problems: activity conflicts, swim level mismatches, unfulfilled preferences, and more.
+
+This repository was primary **distribution point** for the 2026 summer season — requested prototype features shipped directly to staff for real-world feedback. For the web refactor and alternate versions, contact Jay directly (jaymorandev@gmail.com).
 
 ## Download & Install
 
-HappyCamper runs entirely on your computer — no account, no internet connection, and no Java install required (the installer bundles everything). The installed app is named with its version — e.g. **HappyCamper-2.2** — so you can always tell which one you have.
+HappyCamper runs entirely on your computer, after installing it won't need an account, internet connection, or a java installation.
+
+The installed app is named with its version — e.g. **HappyCamper-2.2** — so you can always tell which one you have. 
 
 | Your computer | Download |
 |---|---|
