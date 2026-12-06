@@ -1,6 +1,6 @@
 # HappyCamper
 
-See the [demo site](https://jaymoran103.github.io/happycamper-demo/) for the newest download and an in-browser demo of core features.
+See the [cool new demo site](https://jaymoran103.github.io/happycamper-demo/) for the newest download and an in-browser preview of core features.
 
 
 ## About
@@ -15,7 +15,7 @@ This repository was primary **distribution point** for the 2026 summer season �
 
 HappyCamper runs entirely on your computer, after installing it won't need an account, internet connection, or a java installation.
 
-The installed app is named with its version — e.g. **HappyCamper-2.2** — so you can always tell which one you have. 
+The installed app is named with its version — e.g. **HappyCamper-2.4.0** — so you can always tell which one you have. 
 
 | OS | Download |
 |---|---|
